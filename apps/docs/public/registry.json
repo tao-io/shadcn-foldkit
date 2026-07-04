@@ -15990,6 +15990,21 @@
       }
     },
     {
+      "name": "theme",
+      "type": "registry:theme",
+      "title": "Foldkit CN Theme",
+      "description": "The shadcn-style design-token layer: :root (light) + .dark CSS variables plus the Tailwind v4 @theme color/radius mappings the components consume. Add this so semantic tokens and dark mode work in a fresh consumer (mirrors shadcn-svelte's theme delivery).",
+      "dependencies": [],
+      "devDependencies": [],
+      "registryDependencies": [],
+      "files": [],
+      "meta": {
+        "foldkit": {
+          "artifact": "theme"
+        }
+      }
+    },
+    {
       "name": "ai-elements-attachments",
       "type": "registry:ui",
       "title": "Attachments",
